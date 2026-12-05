@@ -1,379 +1,379 @@
 {
-  "monthStart": "2026-09-01",
-  "monthEnd": "2026-09-30",
+  "monthStart": "2026-12-01",
+  "monthEnd": "2026-12-31",
   "timezone": "Asia/Phnom_Penh",
   "version": 1,
   "data": [
     {
       "sign": "aries",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
+        "summary": "Choose a meaningful priority and give it a visible first step; check your progress each week as year-end plans gather.",
+        "love": "Warm, direct conversations can make shared celebrations feel closer; leave room for a quiet moment together too.",
+        "career": "An early outline and clear roles can help a project reach a useful finish before the holiday rush.",
+        "money": "Set a spending limit for seasonal plans and keep a little flexibility for an unexpected invitation.",
+        "health": "Protect a few pauses between social plans so your energy has time to settle.",
+        "mood": "Purposeful",
+        "luckyColor": "Coral",
         "compatibility": "Sagittarius"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ជ្រើសអាទិភាពដែលមានន័យ ហើយកំណត់ជំហានដំបូងឱ្យមើលឃើញច្បាស់។ ពិនិត្យវឌ្ឍនភាពរៀងរាល់សប្តាហ៍ ពេលគម្រោងចុងឆ្នាំកាន់តែច្រើន។",
+        "love": "ការសន្ទនាដោយត្រង់និងកក់ក្តៅអាចធ្វើឱ្យការអបអរសាទរជាមួយគ្នាកាន់តែស្និទ្ធ។ ទុកពេលស្ងប់ស្ងាត់ខ្លះផងដែរ។",
+        "career": "គ្រោងដំបូងនិងតួនាទីច្បាស់អាចជួយឱ្យគម្រោងបញ្ចប់បានល្អ មុនពេលរដូវបុណ្យមមាញឹក។",
+        "money": "កំណត់ដែនចំណាយសម្រាប់គម្រោងតាមរដូវ ហើយទុកភាពបត់បែនខ្លះសម្រាប់ការអញ្ជើញដែលមិនបានគ្រោង។",
+        "health": "ការផ្អាកខ្លីៗរវាងការជួបជុំអាចឱ្យកម្លាំងរបស់អ្នកស្ងប់ឡើងវិញ។",
+        "mood": "មានគោលបំណង",
+        "luckyColor": "ពណ៌ផ្កាថ្ម",
+        "compatibility": "Sagittarius"
       },
-      "luckyNumber": 1,
+      "luckyNumber": 24,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 84,
+        "career": 82,
+        "money": 79,
+        "health": 76,
+        "luck": 86
       }
     },
     {
       "sign": "taurus",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Keep the routines that ground you and simplify one that has grown cumbersome; steady adjustments can make December more spacious.",
+        "love": "Shared comforts and dependable attention may feel more meaningful than elaborate plans; discuss what each of you would enjoy.",
+        "career": "A realistic milestone can help you finish ongoing work without polishing details that will not change the result.",
+        "money": "Review recurring costs alongside upcoming plans and choose which traditions matter most this year.",
+        "health": "Allow familiar rest and meals to anchor days that include visitors or travel.",
+        "mood": "Grounded",
+        "luckyColor": "Forest Green",
+        "compatibility": "Virgo"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "រក្សាទម្លាប់ដែលធ្វើឱ្យអ្នកមានលំនឹង ហើយសម្រួលទម្លាប់មួយដែលក្លាយជាបន្ទុក។ ការកែតម្រូវជាប់លាប់អាចធ្វើឱ្យខែធ្នូមានពេលទំនេរជាងមុន។",
+        "love": "ភាពសុខស្រួលរួមនិងការយកចិត្តទុកដាក់ជាប់លាប់អាចមានន័យជាងគម្រោងស្មុគស្មាញ។ ពិភាក្សាថាម្នាក់ៗចង់ចំណាយពេលយ៉ាងណា។",
+        "career": "គោលដៅសមរម្យអាចជួយបញ្ចប់ការងារដែលកំពុងបន្ត ដោយមិនចំណាយពេលលើព័ត៌មានលម្អិតដែលមិនផ្លាស់ប្តូរលទ្ធផល។",
+        "money": "ពិនិត្យចំណាយប្រចាំជាមួយគម្រោងដែលជិតមកដល់ ហើយជ្រើសប្រពៃណីណាសំខាន់បំផុតឆ្នាំនេះ។",
+        "health": "ទុកពេលសម្រាកនិងអាហារដែលធ្លាប់ស្គាល់ជាចំណុចមានលំនឹង នៅថ្ងៃដែលមានភ្ញៀវឬការធ្វើដំណើរ។",
+        "mood": "មានលំនឹង",
+        "luckyColor": "ពណ៌បៃតងចាស់",
+        "compatibility": "Virgo"
       },
-      "luckyNumber": 2,
+      "luckyNumber": 38,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 86,
+        "career": 81,
+        "money": 85,
+        "health": 88,
+        "luck": 78
       }
     },
     {
       "sign": "gemini",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Gather the best ideas from conversations, then choose one worth carrying into the new year instead of opening too many plans.",
+        "love": "A curious question can turn a casual exchange into a closer conversation; make time for one-to-one attention.",
+        "career": "Written summaries of decisions can help a busy team remember what continues in January.",
+        "money": "Check event and online costs together; small purchases are easier to notice when viewed as a monthly total.",
+        "health": "Screen-free meals or short walks can quiet the steady flow of updates.",
+        "mood": "Curious",
+        "luckyColor": "Sky Blue",
+        "compatibility": "Libra"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ប្រមូលគំនិតល្អពីការសន្ទនា រួចជ្រើសមួយដែលចង់យកទៅបន្តឆ្នាំថ្មី ជំនួសឱ្យបើកគម្រោងច្រើនពេក។",
+        "love": "សំណួរដោយចង់ដឹងអាចបម្លែងការជជែកធម្មតាទៅជាការសន្ទនាស្និទ្ធ។ ទុកពេលសម្រាប់ការជួបគ្នាផ្ទាល់ផង។",
+        "career": "កំណត់សេចក្តីសម្រេចជាលាយលក្ខណ៍អក្សរអាចជួយក្រុមមមាញឹកចងចាំការងារដែលត្រូវបន្តនៅខែមករា។",
+        "money": "ពិនិត្យថ្លៃកម្មវិធីនិងការទិញអនឡាញរួមគ្នា។ ការទិញតូចៗងាយមើលឃើញពេលដាក់ជាចំនួនសរុបប្រចាំខែ។",
+        "health": "អាហារដោយមិនប្រើអេក្រង់ ឬការដើរខ្លីអាចបន្ធូរលំហូរព័ត៌មានជាប់ៗគ្នា។",
+        "mood": "ចង់ដឹង",
+        "luckyColor": "ពណ៌ខៀវផ្ទៃមេឃ",
+        "compatibility": "Libra"
       },
-      "luckyNumber": 3,
+      "luckyNumber": 11,
       "scores": {
         "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "career": 87,
+        "money": 81,
+        "health": 73,
+        "luck": 89
       }
     },
     {
       "sign": "cancer",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Share the planning for family or home traditions so care does not become a one-person responsibility.",
+        "love": "Say what would make the season supportive for you and invite loved ones to share their hopes too.",
+        "career": "Specific check-ins can clarify shared responsibilities and make it easier for others to contribute.",
+        "money": "Set a comfortable range for shared costs before agreeing to holiday plans.",
+        "health": "Leave space between gatherings and keep a familiar end-of-day pause.",
+        "mood": "Nurturing",
+        "luckyColor": "Silver",
+        "compatibility": "Pisces"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ចែករំលែកការរៀបចំប្រពៃណីគ្រួសារ ឬផ្ទះ ដើម្បីកុំឱ្យការយកចិត្តទុកដាក់ក្លាយជាកាតព្វកិច្ចរបស់មនុស្សតែម្នាក់។",
+        "love": "ប្រាប់ថាអ្វីនឹងធ្វើឱ្យអ្នកមានអារម្មណ៍ថាទទួលបានការគាំទ្រ ហើយអញ្ជើញមនុស្សជិតស្និទ្ធប្រាប់ក្តីសង្ឃឹមរបស់ពួកគេផង។",
+        "career": "ការសួរសុខទុក្ខដោយជាក់លាក់អាចបញ្ជាក់ភារកិច្ចរួម និងធ្វើឱ្យអ្នកដទៃចូលរួមបានងាយ។",
+        "money": "កំណត់ចំនួនដែលមានផាសុកភាពសម្រាប់ចំណាយរួម មុនព្រមទទួលគម្រោងបុណ្យ។",
+        "health": "ទុកចន្លោះរវាងការជួបជុំ និងរក្សាពេលស្ងប់ដែលធ្លាប់ស្គាល់នៅចុងថ្ងៃ។",
+        "mood": "ថែទាំ",
+        "luckyColor": "ពណ៌ប្រាក់",
+        "compatibility": "Pisces"
       },
-      "luckyNumber": 4,
+      "luckyNumber": 26,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 88,
+        "career": 85,
+        "money": 76,
+        "health": 79,
+        "luck": 81
       }
     },
     {
       "sign": "leo",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Invite others to shape a shared celebration or project so everyone can feel welcome in the result.",
+        "love": "Remember a small personal detail; thoughtful attention can carry more warmth than a grand gesture.",
+        "career": "Explain the team’s contribution as well as your own, and make next steps clear after a presentation.",
+        "money": "Decide on a total limit for gifts and events before making separate purchases.",
+        "health": "Balance lively gatherings with creative time that has no audience or score.",
+        "mood": "Radiant",
+        "luckyColor": "Gold",
+        "compatibility": "Aries"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "អញ្ជើញអ្នកដទៃចូលរួមរៀបចំពិធី ឬគម្រោងរួម ដើម្បីឱ្យមនុស្សគ្រប់គ្នាមានអារម្មណ៍ស្វាគមន៍។",
+        "love": "ការចងចាំព័ត៌មានផ្ទាល់ខ្លួនតូចមួយអាចបង្ហាញភាពកក់ក្តៅជាងកាយវិការធំៗ។",
+        "career": "បង្ហាញចំណែកការងាររបស់ក្រុមផងដែរ ហើយបញ្ជាក់ជំហានបន្ទាប់ឱ្យច្បាស់ក្រោយបទបង្ហាញ។",
+        "money": "កំណត់ដែនចំណាយសរុបសម្រាប់អំណោយនិងកម្មវិធី មុនធ្វើការទិញម្តងមួយៗ។",
+        "health": "ផ្គូផ្គងការជួបជុំសកម្មជាមួយពេលច្នៃប្រឌិតដែលគ្មានអ្នកមើលឬពិន្ទុ។",
+        "mood": "ភ្លឺស្វាង",
+        "luckyColor": "ពណ៌មាស",
+        "compatibility": "Aries"
       },
-      "luckyNumber": 5,
+      "luckyNumber": 42,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 86,
+        "career": 89,
+        "money": 83,
+        "health": 74,
+        "luck": 80
       }
     },
     {
       "sign": "virgo",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Prioritize the tasks that truly need to finish this month and give remaining work a realistic date in January.",
+        "love": "Ask whether advice is wanted before trying to solve a loved one’s concern; share your needs simply too.",
+        "career": "Clear handoffs and notes can help close projects while leaving unfinished items easy to resume.",
+        "money": "Review subscriptions, travel and gift plans together, choosing a few priorities instead of optimizing everything.",
+        "health": "Keep one simple routine steady when schedules shift, and allow some disruptions without self-criticism.",
+        "mood": "Clear-minded",
+        "luckyColor": "Navy",
+        "compatibility": "Taurus"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ផ្តល់អាទិភាពដល់ការងារដែលត្រូវបញ្ចប់ពិតក្នុងខែនេះ ហើយកំណត់ថ្ងៃសមរម្យនៅខែមករាសម្រាប់ការងារដែលនៅសល់។",
+        "love": "សួរមុនថាតើគេចង់បានយោបល់ឬទេ មុនព្យាយាមដោះស្រាយកង្វល់របស់មនុស្សជិតស្និទ្ធ។ ប្រាប់តម្រូវការរបស់អ្នកដោយសាមញ្ញផង។",
+        "career": "ការប្រគល់ការងារនិងកំណត់ត្រាច្បាស់អាចជួយបញ្ចប់គម្រោង និងងាយបន្តការងារដែលនៅសល់។",
+        "money": "ពិនិត្យសេវាជាវ ការធ្វើដំណើរ និងអំណោយជាមួយគ្នា ដោយជ្រើសអាទិភាពសំខាន់ៗពីរបី។",
+        "health": "រក្សាទម្លាប់សាមញ្ញមួយឱ្យនៅថេរ ពេលកាលវិភាគប្រែប្រួល ហើយអត់ឱនចំពោះការរំខានខ្លះ។",
+        "mood": "គិតច្បាស់",
+        "luckyColor": "ពណ៌ខៀវចាស់",
+        "compatibility": "Taurus"
       },
-      "luckyNumber": 6,
+      "luckyNumber": 5,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 80,
+        "career": 83,
+        "money": 90,
+        "health": 84,
+        "luck": 82
       }
     },
     {
       "sign": "libra",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Name your own preference before coordinating plans with others; a kind boundary can make gatherings more enjoyable.",
+        "love": "Honest preferences help avoid guesswork; suggest a plan you like and welcome a different idea in return.",
+        "career": "Clarify who owns the final step on a shared task and when you will check in again.",
+        "money": "Compare a seasonal purchase with its practical use and your spending limit before deciding.",
+        "health": "Alternate busy social time with a calm setting where you can recharge.",
+        "mood": "Balanced",
+        "luckyColor": "Rose",
+        "compatibility": "Gemini"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ប្រាប់ចំណង់ចំណូលចិត្តរបស់ខ្លួនមុនសម្របសម្រួលគម្រោងជាមួយអ្នកដទៃ។ ព្រំដែនសុភាពអាចធ្វើឱ្យការជួបជុំរីករាយជាងមុន។",
+        "love": "ការប្រាប់ចំណង់ចំណូលចិត្តដោយស្មោះជួយកុំឱ្យមនុស្សទាំងពីរត្រូវទាយចិត្តគ្នា។ ស្នើគម្រោងដែលអ្នកចូលចិត្ត ហើយទទួលយកគំនិតផ្សេងផង។",
+        "career": "បញ្ជាក់ថានរណាទទួលជំហានចុងក្រោយក្នុងការងាររួម និងពេលណានឹងពិនិត្យឡើងវិញ។",
+        "money": "ប្រៀបធៀបការទិញតាមរដូវនឹងការប្រើប្រាស់ជាក់ស្តែងនិងដែនចំណាយ មុនសម្រេចចិត្ត។",
+        "health": "ប្ដូរការជួបជុំមមាញឹកជាមួយបរិយាកាសស្ងប់ដែលអាចជួយស្តារកម្លាំង។",
+        "mood": "មានតុល្យភាព",
+        "luckyColor": "ពណ៌ផ្កាឈូក",
+        "compatibility": "Gemini"
       },
-      "luckyNumber": 7,
+      "luckyNumber": 31,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 87,
+        "career": 86,
+        "money": 79,
+        "health": 77,
+        "luck": 83
       }
     },
     {
       "sign": "scorpio",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Separate facts from assumptions before revisiting a private plan or raising a sensitive question.",
+        "love": "Trust grows through consistency and clear boundaries; let closeness deepen without expecting anyone to read hints.",
+        "career": "Lead with the central finding in focused work, then invite another view on details that affect the group.",
+        "money": "Give significant purchases time to compare with longer-term priorities rather than deciding in a charged moment.",
+        "health": "Choose private restorative time without feeling obliged to explain every need for quiet.",
+        "mood": "Reflective",
+        "luckyColor": "Burgundy",
+        "compatibility": "Cancer"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "បែងចែកការពិតពីការសន្មត មុនត្រឡប់ទៅកែផែនការផ្ទាល់ខ្លួន ឬលើកសំណួរដែលពិបាក។",
+        "love": "ភាពទុកចិត្តកើនឡើងតាមភាពជាប់លាប់និងព្រំដែនច្បាស់។ ទុកឱ្យភាពស្និទ្ធស្នាលរីកចម្រើន ដោយមិនរំពឹងឱ្យនរណាម្នាក់ទាយចិត្ត។",
+        "career": "បង្ហាញលទ្ធផលសំខាន់ជាមុនក្នុងការងារដែលផ្តោតអារម្មណ៍ រួចសុំទស្សនៈបន្ថែមលើព័ត៌មានដែលប៉ះពាល់ក្រុម។",
+        "money": "ទុកពេលប្រៀបធៀបការទិញសំខាន់នឹងអាទិភាពរយៈពេលវែង ជំនួសឱ្យសម្រេចចិត្តពេលអារម្មណ៍ខ្លាំង។",
+        "health": "ជ្រើសពេលសម្រាកផ្ទាល់ខ្លួនដោយមិនមានអារម្មណ៍ថាត្រូវពន្យល់គ្រប់តម្រូវការសម្រាប់ភាពស្ងប់។",
+        "mood": "ពិចារណា",
+        "luckyColor": "ពណ៌ក្រហមស្រា",
+        "compatibility": "Cancer"
       },
-      "luckyNumber": 8,
+      "luckyNumber": 54,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 84,
+        "career": 82,
+        "money": 88,
+        "health": 78,
+        "luck": 85
       }
     },
     {
       "sign": "sagittarius",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Pick one genuinely appealing outing rather than accepting every invitation; keep the calendar flexible around it.",
+        "love": "Humor can lighten the season, while attentive listening helps relationships feel dependable; make room for both.",
+        "career": "Connect a broad goal to a near-term milestone and confirm who will carry it forward.",
+        "money": "Estimate the full cost of travel and celebrations, keeping optional extras optional.",
+        "health": "Schedule a quieter stretch after active days so the month has room to breathe.",
+        "mood": "Adventurous",
+        "luckyColor": "Turquoise",
+        "compatibility": "Leo"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ជ្រើសការចេញក្រៅមួយដែលអ្នកចាប់អារម្មណ៍ពិត ជំនួសឱ្យទទួលរាល់ការអញ្ជើញ។ ទុកប្រតិទិនឱ្យមានភាពបត់បែនជុំវិញគម្រោងនោះ។",
+        "love": "ការលេងសើចអាចធ្វើឱ្យរដូវនេះស្រាល ប៉ុន្តែការស្តាប់ដោយយកចិត្តទុកដាក់ជួយឱ្យទំនាក់ទំនងមានភាពទុកចិត្ត។ ទុកកន្លែងឱ្យទាំងពីរ។",
+        "career": "ភ្ជាប់គោលដៅទូលំទូលាយជាមួយជំហានជិតមួយ ហើយបញ្ជាក់ថានរណានឹងទទួលខុសត្រូវបន្ត។",
+        "money": "ប៉ាន់ប្រមាណចំណាយសរុបសម្រាប់ការធ្វើដំណើរនិងការប្រារព្ធ ហើយទុករបស់បន្ថែមជាជម្រើស។",
+        "health": "រៀបចំពេលស្ងប់ក្រោយថ្ងៃសកម្ម ដើម្បីឱ្យខែនេះមានកន្លែងដកដង្ហើម។",
+        "mood": "ចូលចិត្តស្វែងយល់",
+        "luckyColor": "ពណ៌ខៀវខ្ចី",
+        "compatibility": "Leo"
       },
-      "luckyNumber": 9,
+      "luckyNumber": 63,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
+        "love": 85,
+        "career": 84,
+        "money": 81,
+        "health": 75,
         "luck": 91
       }
     },
     {
       "sign": "capricorn",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Review what progressed toward a long-term goal and choose one realistic next step for January.",
+        "love": "Loved ones may value your presence more than a solution; ask if they want help, company, or a conversation.",
+        "career": "Share project status early and leave a clear handoff for work that can wait until colleagues return.",
+        "money": "List known obligations before adding plans; a simple overview is enough without a perfect forecast.",
+        "health": "Set a stopping point for work and protect time away from responsibilities.",
+        "mood": "Steady",
+        "luckyColor": "Charcoal",
+        "compatibility": "Taurus"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ពិនិត្យវឌ្ឍនភាពគោលដៅរយៈពេលវែង ហើយជ្រើសជំហានបន្ទាប់តែមួយដែលអាចធ្វើបាននៅខែមករា។",
+        "love": "មនុស្សជិតស្និទ្ធអាចឱ្យតម្លៃលើវត្តមានរបស់អ្នកជាងដំណោះស្រាយ។ សួរថាចង់បានជំនួយ ការនៅក្បែរ ឬការសន្ទនា។",
+        "career": "ចែករំលែកស្ថានភាពគម្រោងជាមុន និងកត់ការប្រគល់ការងារដែលអាចរង់ចាំរហូតដល់មិត្តរួមការងារត្រឡប់មកវិញ។",
+        "money": "កត់កាតព្វកិច្ចដែលដឹងរួច មុនបន្ថែមគម្រោងថ្មី។ ទិដ្ឋភាពសាមញ្ញគ្រប់គ្រាន់ ដោយមិនចាំបាច់ព្យាករណ៍ល្អឥតខ្ចោះ។",
+        "health": "កំណត់ពេលបញ្ចប់ការងារ ហើយការពារពេលឆ្ងាយពីកាតព្វកិច្ច។",
+        "mood": "ស្ថិរភាព",
+        "luckyColor": "ពណ៌ប្រផេះចាស់",
+        "compatibility": "Taurus"
       },
-      "luckyNumber": 10,
+      "luckyNumber": 8,
       "scores": {
         "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "career": 79,
+        "money": 91,
+        "health": 86,
+        "luck": 77
       }
     },
     {
       "sign": "aquarius",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Test an unconventional idea against a real everyday need; ask a potential user what a small trial should show.",
+        "love": "Make time with friends beyond group chats and event planning; exchange thoughts with genuine curiosity.",
+        "career": "Explain what changes in a new process, what stays familiar, and where feedback should go.",
+        "money": "Review small digital service charges together and keep the ones that still serve your priorities.",
+        "health": "Solitude and a personal interest can help you feel like yourself amid a socially active month.",
+        "mood": "Inventive",
+        "luckyColor": "Indigo",
+        "compatibility": "Gemini"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "សាកល្បងគំនិតថ្មីដោយភ្ជាប់ទៅនឹងតម្រូវការប្រចាំថ្ងៃពិត។ សួរអ្នកដែលអាចប្រើវាថាការសាកល្បងតូចមួយគួរបង្ហាញអ្វី។",
+        "love": "ទុកពេលជួបមិត្តក្រៅពីការជជែកក្រុមនិងការរៀបចំពិធី។ ចែករំលែកគំនិតដែលកំពុងពិចារណាឡើងវិញ ហើយស្តាប់ដោយចង់ដឹង។",
+        "career": "ពន្យល់អ្វីផ្លាស់ប្តូរនិងអ្វីនៅដដែលក្នុងដំណើរការថ្មី រួចប្រាប់ថាគួរផ្ញើយោបល់ទៅកន្លែងណា។",
+        "money": "ពិនិត្យថ្លៃសេវាឌីជីថលតូចៗរួមគ្នា ហើយរក្សាតែអ្វីដែលនៅតែសមនឹងអាទិភាព។",
+        "health": "ពេលនៅម្នាក់ឯងនិងចំណង់ចំណូលចិត្តផ្ទាល់ខ្លួនអាចជួយឱ្យអ្នកមានអារម្មណ៍ជាខ្លួនឯងក្នុងខែជួបជុំច្រើន។",
+        "mood": "ច្នៃប្រឌិត",
+        "luckyColor": "ពណ៌ខៀវចាស់លាយស្វាយ",
+        "compatibility": "Gemini"
       },
-      "luckyNumber": 11,
+      "luckyNumber": 19,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
+        "love": 83,
+        "career": 85,
+        "money": 88,
         "health": 80,
-        "luck": 91
+        "luck": 87
       }
     },
     {
       "sign": "pisces",
       "en": {
-        "summary": "Today is a good day to organize your priorities.",
-        "love": "Listen carefully and speak kindly.",
-        "career": "Finish one small task at a time.",
-        "money": "Plan your spending before making purchases.",
-        "health": "Make time for rest and a gentle walk.",
-        "mood": "Calm",
-        "luckyColor": "Blue",
-        "compatibility": "Sagittarius"
+        "summary": "Give a creative thought a simple form, then decide whether it deserves more attention next month.",
+        "love": "Share what support you can offer while staying honest about your own limits; gentle clarity can comfort both people.",
+        "career": "Pair an imaginative idea with a concrete example so collaborators can picture using it.",
+        "money": "Return to your original needs when seasonal options feel equally appealing.",
+        "health": "Protect small moments of quiet, music, or a warm drink without turning them into another goal.",
+        "mood": "Dreamy",
+        "luckyColor": "Lavender",
+        "compatibility": "Cancer"
       },
       "kh": {
-        "summary": "ថ្ងៃនេះជាថ្ងៃល្អសម្រាប់រៀបចំអាទិភាពរបស់អ្នក។",
-        "love": "ស្តាប់ដោយយកចិត្តទុកដាក់ និងនិយាយដោយសុភាព។",
-        "career": "បញ្ចប់កិច្ចការតូចៗម្តងមួយៗ។",
-        "money": "រៀបចំផែនការចំណាយមុនពេលទិញទំនិញ។",
-        "health": "ទុកពេលសម្រាប់សម្រាក និងដើរលំហែកាយ។",
-        "mood": "ស្ងប់ស្ងាត់",
-        "luckyColor": "ពណ៌ខៀវ",
-        "compatibility": "ធ្នូ"
+        "summary": "ផ្តល់ទម្រង់សាមញ្ញដល់គំនិតច្នៃប្រឌិត រួចសម្រេចថាវាសមនឹងការយកចិត្តទុកដាក់បន្តខែក្រោយឬទេ។",
+        "love": "ប្រាប់ថាអ្នកអាចផ្តល់ការគាំទ្រអ្វី ដោយស្មោះចំពោះដែនកំណត់របស់ខ្លួន។ ភាពច្បាស់សុភាពអាចលួងលោមមនុស្សទាំងពីរ។",
+        "career": "ភ្ជាប់គំនិតច្នៃប្រឌិតជាមួយឧទាហរណ៍ជាក់ស្តែង ដើម្បីឱ្យមិត្តរួមការងារមើលឃើញរបៀបប្រើវា។",
+        "money": "ត្រឡប់ទៅតម្រូវការដើម ពេលជម្រើសតាមរដូវមើលទៅទាក់ទាញស្មើគ្នា។",
+        "health": "ការស្ងប់ស្ងាត់ តន្ត្រី ឬភេសជ្ជៈក្តៅអាចជួយឱ្យអ្នកនៅជាមួយពេលបច្ចុប្បន្ន ដោយមិនបម្លែងវាទៅជាគោលដៅថ្មី។",
+        "mood": "ស្រមើស្រមៃ",
+        "luckyColor": "ពណ៌ស្វាយខ្ចី",
+        "compatibility": "Cancer"
       },
-      "luckyNumber": 12,
+      "luckyNumber": 7,
       "scores": {
-        "love": 82,
-        "career": 75,
-        "money": 68,
-        "health": 80,
-        "luck": 91
+        "love": 89,
+        "career": 87,
+        "money": 78,
+        "health": 81,
+        "luck": 84
       }
     }
   ]
