@@ -1,318 +1,318 @@
 {
-  "weekStart": "2026-12-14",
-  "weekEnd": "2026-12-20",
+  "weekStart": "2026-12-21",
+  "weekEnd": "2026-12-27",
   "timezone": "Asia/Phnom_Penh",
   "data": [
     {
       "sign": "aries",
       "en": {
-        "summary": "This week rewards a clear sequence: finish one lingering task, then give the next idea a fair look. A brief pause before replying can help you keep momentum without promising more than you can deliver.",
-        "love": "A caring gesture lands best when it matches what the other person actually needs. Ask a simple question, then make room for an honest answer.",
-        "career": "A project may move faster once responsibilities are stated plainly. Confirm who owns the next step and when you will check progress together.",
-        "money": "Before adding a new expense, compare it with the plans already on your calendar. A small adjustment now can leave more room for something you value later.",
-        "health": "Keep some breathing space between busy commitments. A short stretch or quiet break can help you return to the day with steadier attention."
+        "summary": "Your week opens with several ways to move forward, but choosing one clear priority will make your energy easier to direct. Finish a small pending step before adding a new commitment.",
+        "love": "A straightforward conversation can make affection feel more secure. Say what you appreciate, then ask what would make the next few days feel easier for the other person.",
+        "career": "A shared task may need a firmer order. Write down the first two actions and confirm who is handling each one before the team gets pulled in different directions.",
+        "money": "Holiday plans can make small purchases add up. Check the full list before adding extras and keep space for a choice you value most.",
+        "health": "Give yourself a short reset between busy plans. A quiet pause or gentle movement can help you return to the week with clearer attention."
       },
       "kh": {
-        "summary": "សប្តាហ៍នេះសមស្របនឹងការរៀបចំជំហានឱ្យច្បាស់៖ បញ្ចប់ការងារមួយដែលនៅសេសសល់សិន រួចចាំពិនិត្យគំនិតថ្មី។ ការផ្អាកបន្តិចមុនឆ្លើយអាចជួយឱ្យបន្តទៅមុខ ដោយមិនសន្យាលើសពីអ្វីដែលអាចធ្វើបាន។",
-        "love": "កាយវិការយកចិត្តទុកដាក់មានន័យជាង ពេលវាត្រូវនឹងអ្វីដែលម្ខាងទៀតត្រូវការ។ សួរដោយសាមញ្ញ ហើយទុកឱកាសឱ្យគេឆ្លើយដោយស្មោះត្រង់។",
-        "career": "គម្រោងអាចដំណើរការលឿនជាងមុន ពេលបែងចែកការទទួលខុសត្រូវឱ្យច្បាស់។ បញ្ជាក់ថាអ្នកណាធ្វើជំហានបន្ទាប់ និងពេលណានឹងពិនិត្យវឌ្ឍនភាពជាមួយគ្នា។",
-        "money": "មុនបន្ថែមការចំណាយថ្មី សូមប្រៀបធៀបនឹងផែនការដែលបានកំណត់រួច។ ការកែសម្រួលតូចមួយឥឡូវនេះអាចទុកកន្លែងសម្រាប់អ្វីដែលអ្នកឱ្យតម្លៃនៅពេលក្រោយ។",
-        "health": "ទុកចន្លោះសម្រាកខ្លះរវាងការណាត់ជួបដែលរវល់។ ការលាតសន្ធឹងខ្លី ឬពេលស្ងប់បន្តិចអាចជួយឱ្យត្រឡប់ទៅធ្វើការដោយផ្តោតអារម្មណ៍ជាងមុន។"
+        "summary": "ដើមសប្តាហ៍នេះមានផ្លូវជាច្រើនឱ្យបន្តទៅមុខ ប៉ុន្តែការជ្រើសអាទិភាពមួយឱ្យច្បាស់នឹងជួយឱ្យផ្តោតកម្លាំងបានល្អ។ បញ្ចប់ជំហានតូចមួយដែលនៅសេសសល់ មុនទទួលការងារថ្មី។",
+        "love": "ការសន្ទនាត្រង់ៗអាចធ្វើឱ្យទំនាក់ទំនងមានភាពកក់ក្តៅនិងទុកចិត្តជាងមុន។ ប្រាប់ពីអ្វីដែលអ្នកកោតសរសើរ រួចសួរថាអ្វីអាចធ្វើឱ្យប៉ុន្មានថ្ងៃខាងមុខងាយស្រួលសម្រាប់ម្ខាងទៀត។",
+        "career": "ការងាររួមមួយអាចត្រូវការលំដាប់ច្បាស់ជាងមុន។ កត់សកម្មភាពពីរដំបូង ហើយបញ្ជាក់ថាអ្នកណាទទួលខុសត្រូវមួយៗ មុនក្រុមចាប់ផ្តើមបែកទិស។",
+        "money": "ផែនការថ្ងៃឈប់សម្រាកអាចធ្វើឱ្យការទិញតូចៗកើនឡើង។ ពិនិត្យបញ្ជីទាំងមូលមុនបន្ថែមរបស់ផ្សេង ហើយទុកថវិកាសម្រាប់អ្វីដែលអ្នកឱ្យតម្លៃជាងគេ។",
+        "health": "ទុកពេលសម្រាកខ្លីមួយចន្លោះផែនការរវល់ៗ។ ពេលស្ងប់ ឬចលនាស្រាលៗអាចជួយឱ្យត្រឡប់មកផ្តោតអារម្មណ៍បានល្អជាងមុន។"
       },
-      "luckyNumber": 83,
-      "bestDay": "wednesday",
+      "luckyNumber": 32,
+      "bestDay": "tuesday",
       "scores": {
-        "love": 82,
-        "career": 86,
-        "money": 73,
-        "health": 78,
-        "luck": 84
+        "love": 84,
+        "career": 81,
+        "money": 86,
+        "health": 72,
+        "luck": 80
       }
     },
     {
       "sign": "taurus",
       "en": {
-        "summary": "A familiar routine may benefit from one thoughtful change. Keep the parts that make your day easier and adjust only what has become inconvenient.",
-        "love": "Steady affection grows through shared attention. Choose a relaxed moment to talk about a small plan you would both enjoy.",
-        "career": "A careful review of details can prevent extra work later. Make a short checklist and share it with anyone who depends on your part of the task.",
-        "money": "A practical purchase may be worthwhile, but give yourself time to compare quality and cost. Avoid letting a limited-time offer rush your decision.",
-        "health": "Make room for a comfortable pace rather than filling every open hour. A meal without distractions can become a welcome reset."
+        "summary": "A steady pace helps you notice which parts of your routine still serve you well. Keep those anchors and make one modest adjustment where the week feels crowded.",
+        "love": "Comfort grows through shared, ordinary moments. Suggest a simple plan together and give the other person a real say in how it takes shape.",
+        "career": "A careful handover can prevent confusion later in the week. Put the key detail in writing and agree when you will check that the work is on track.",
+        "money": "Several seasonal expenses may compete for attention. Set a comfortable limit first, then compare options without letting urgency decide for you.",
+        "health": "Make room for a familiar source of ease, even if the calendar is full. A relaxed meal or a little time outdoors can soften a demanding day."
       },
       "kh": {
-        "summary": "ទម្លាប់ដែលធ្លាប់ធ្វើអាចត្រូវការការកែប្រែដោយគិតពិចារណាមួយ។ រក្សាផ្នែកដែលជួយឱ្យថ្ងៃរបស់អ្នកងាយស្រួល ហើយកែតែអ្វីដែលចាប់ផ្តើមមិនសម។",
-        "love": "ភាពស្រឡាញ់ដែលនឹងនររីកចម្រើនតាមរយៈការយកចិត្តទុកដាក់គ្នា។ ជ្រើសពេលសម្រាកមួយដើម្បីនិយាយពីផែនការតូចមួយដែលអ្នកទាំងពីរចង់ធ្វើ។",
-        "career": "ការពិនិត្យលម្អិតដោយប្រុងប្រយ័ត្នអាចជួយកាត់បន្ថយការងារបន្ថែមនៅពេលក្រោយ។ រៀបបញ្ជីខ្លីមួយ ហើយចែករំលែកជាមួយអ្នកដែលពឹងផ្អែកលើផ្នែកការងាររបស់អ្នក។",
-        "money": "ការទិញរបស់ប្រើប្រាស់អាចមានប្រយោជន៍ ប៉ុន្តែទុកពេលប្រៀបធៀបគុណភាពនិងតម្លៃ។ កុំឱ្យការផ្តល់ជូនមានកំណត់បង្ខំឱ្យសម្រេចចិត្តប្រញាប់។",
-        "health": "ទុកពេលឱ្យថ្ងៃដំណើរការតាមល្បឿនស្រួល ជាជាងបំពេញម៉ោងទំនេរទាំងអស់។ ការញ៉ាំអាហារដោយមិនរវល់អាចជួយឱ្យមានអារម្មណ៍ស្រស់ស្រាយឡើងវិញ។"
+        "summary": "ការដំណើរការតាមល្បឿននឹងនរជួយឱ្យអ្នកសង្កេតឃើញថាផ្នែកណានៃទម្លាប់នៅតែមានប្រយោជន៍។ រក្សាចំណុចទាំងនោះ ហើយកែតែរឿងតូចមួយដែលធ្វើឱ្យសប្តាហ៍មានភាពចង្អៀត។",
+        "love": "ភាពស្និទ្ធស្នាលកើនឡើងតាមពេលវេលាសាមញ្ញដែលបានចែករំលែក។ ស្នើផែនការងាយៗមួយជាមួយគ្នា ហើយឱ្យម្ខាងទៀតមានសិទ្ធិសម្រេចលើរបៀបរៀបចំផង។",
+        "career": "ការប្រគល់ការងារដោយប្រុងប្រយ័ត្នអាចជួយជៀសវាងការភាន់ច្រឡំនៅពេលក្រោយ។ សរសេរព័ត៌មានសំខាន់ ហើយកំណត់ពេលពិនិត្យថាការងារកំពុងដំណើរការល្អឬអត់។",
+        "money": "ចំណាយតាមរដូវអាចប្រកួតប្រជែងគ្នាលើការយកចិត្តទុកដាក់។ កំណត់ព្រំដែនដែលសមរម្យជាមុន រួចប្រៀបធៀបជម្រើសដោយមិនឱ្យភាពប្រញាប់ជាអ្នកសម្រេចជំនួស។",
+        "health": "ទុកកន្លែងសម្រាប់អ្វីដែលធ្វើឱ្យអ្នកស្រួលចិត្ត ទោះកាលវិភាគពេញក៏ដោយ។ ការញ៉ាំអាហារដោយស្ងប់ ឬចំណាយពេលក្រៅផ្ទះបន្តិចអាចធ្វើឱ្យថ្ងៃធ្ងន់ស្រាលជាងមុន។"
       },
-      "luckyNumber": 27,
+      "luckyNumber": 68,
       "bestDay": "friday",
       "scores": {
-        "love": 87,
-        "career": 79,
-        "money": 84,
-        "health": 88,
-        "luck": 76
+        "love": 86,
+        "career": 82,
+        "money": 80,
+        "health": 84,
+        "luck": 77
       }
     },
     {
       "sign": "gemini",
       "en": {
-        "summary": "Several interesting conversations may compete for your attention. Write down the one idea you want to follow and give it a specific next step before moving on.",
-        "love": "Curiosity can bring a lighter tone to a close relationship. Ask about something the other person has been enjoying lately and listen without trying to steer the topic.",
-        "career": "You may be useful as a connector between people or ideas. Summarize the shared goal before suggesting a new approach, so the group knows what it is solving.",
-        "money": "Keep shopping or planning decisions focused by naming your top two priorities. That simple limit can reduce the temptation to keep comparing every option.",
-        "health": "A change of scenery can help break up a screen-heavy day. Choose an easy activity that lets your attention settle for a while."
+        "summary": "New ideas may arrive faster than you can use them. Capture the most promising one and choose a small experiment so your curiosity has somewhere practical to go.",
+        "love": "A light conversation can reveal what someone close has been thinking about. Ask a question you have not asked before and listen without preparing your reply.",
+        "career": "You can help a group by connecting details that seemed unrelated. Summarize the common goal first, then offer one option the team can test.",
+        "money": "Before paying for a new service or event, check whether the dates and terms fit your plans. A moment of comparison can save unnecessary follow-up later.",
+        "health": "Give your attention a break from constant switching. A single-task activity may feel refreshing after a week of messages and moving plans."
       },
       "kh": {
-        "summary": "ការសន្ទនាគួរឱ្យចាប់អារម្មណ៍ជាច្រើនអាចទាមទារការយកចិត្តទុកដាក់របស់អ្នក។ កត់គំនិតមួយដែលចង់បន្ត ហើយកំណត់ជំហានបន្ទាប់ជាក់លាក់ មុនប្តូរទៅរឿងផ្សេង។",
-        "love": "ការចង់ដឹងអាចធ្វើឱ្យទំនាក់ទំនងជិតស្និទ្ធមានភាពស្រស់ស្រាយ។ សួរថាម្ខាងទៀតកំពុងចូលចិត្តអ្វីថ្មីៗ ហើយស្តាប់ដោយមិនប្រញាប់បង្វែរប្រធានបទ។",
-        "career": "អ្នកអាចមានប្រយោជន៍ក្នុងការភ្ជាប់មនុស្ស ឬគំនិតផ្សេងៗ។ សង្ខេបគោលដៅរួមសិន មុនស្នើវិធីថ្មី ដើម្បីឱ្យក្រុមដឹងថាកំពុងដោះស្រាយរឿងអ្វី។",
-        "money": "រក្សាការសម្រេចចិត្តទិញឬរៀបចំផែនការឱ្យផ្តោត ដោយកំណត់អាទិភាពពីរមុន។ ការកំណត់សាមញ្ញនេះអាចកាត់បន្ថយការប្រៀបធៀបជម្រើសមិនចេះចប់។",
-        "health": "ការប្តូរបរិយាកាសអាចជួយបំបែកថ្ងៃដែលមើលអេក្រង់ច្រើន។ ជ្រើសសកម្មភាពងាយៗមួយដែលអនុញ្ញាតឱ្យអារម្មណ៍និងការយកចិត្តទុកដាក់ស្ងប់ស្រួល។"
+        "summary": "គំនិតថ្មីៗអាចកើតឡើងលឿនជាងដែលអ្នកអាចយកទៅប្រើ។ កត់គំនិតដែលមានសក្តានុពលជាងគេ ហើយជ្រើសការសាកល្បងតូចមួយដើម្បីឱ្យការចង់ដឹងមានទិសដៅជាក់ស្តែង។",
+        "love": "ការសន្ទនាស្រាលៗអាចបង្ហាញអ្វីដែលមនុស្សជិតស្និទ្ធកំពុងគិត។ សួរសំណួរមួយដែលមិនធ្លាប់សួរ ហើយស្តាប់ដោយមិនទាន់រៀបចំចម្លើយទុកជាមុន។",
+        "career": "អ្នកអាចជួយក្រុមដោយភ្ជាប់ព័ត៌មានលម្អិតដែលមើលទៅមិនពាក់ព័ន្ធគ្នា។ សង្ខេបគោលដៅរួមសិន រួចស្នើជម្រើសមួយសម្រាប់ក្រុមសាកល្បង។",
+        "money": "មុនបង់ប្រាក់សម្រាប់សេវាឬព្រឹត្តិការណ៍ថ្មី ពិនិត្យថាកាលបរិច្ឆេទនិងលក្ខខណ្ឌសមនឹងផែនការរបស់អ្នកឬអត់។ ការប្រៀបធៀបបន្តិចអាចជួយកាត់បន្ថយការងារតាមដាននៅពេលក្រោយ។",
+        "health": "ទុកពេលឱ្យការយកចិត្តទុកដាក់សម្រាកពីការប្តូរកិច្ចការជាប់ៗគ្នា។ សកម្មភាពមួយដែលធ្វើតែមួយមុខអាចធ្វើឱ្យស្រស់ស្រាយ បន្ទាប់ពីសប្តាហ៍មានសារច្រើននិងផែនការប្រែប្រួល។"
       },
-      "luckyNumber": 14,
+      "luckyNumber": 21,
       "bestDay": "thursday",
       "scores": {
-        "love": 79,
-        "career": 83,
+        "love": 80,
+        "career": 86,
         "money": 82,
-        "health": 71,
-        "luck": 88
+        "health": 76,
+        "luck": 90
       }
     },
     {
       "sign": "cancer",
       "en": {
-        "summary": "A familiar responsibility may feel easier when you divide it into smaller parts. Finish one portion, then decide whether the remaining plan still needs to be as ambitious.",
-        "love": "A thoughtful check-in can make space for a more open conversation. Share what has been on your mind without expecting the other person to solve it immediately.",
-        "career": "Someone may appreciate a clear update more than a polished explanation. Tell them what is complete, what is still uncertain, and when you can follow up.",
-        "money": "Home-related plans can bring several small costs together. Review the list before buying supplies and see what can be reused or postponed.",
-        "health": "You may feel better with a quieter stretch in the middle of a busy week. Protect a little personal time and choose something calming that you already enjoy."
+        "summary": "A familiar responsibility may feel more manageable if you decide what can wait. Choose one task to complete fully and leave the rest with a clear next step.",
+        "love": "Being present can matter more than finding the perfect words. Let someone know you have time to listen, and allow the conversation to unfold at its own pace.",
+        "career": "A thoughtful follow-up can make collaboration feel smoother. Share the detail that changed, then ask whether the updated plan still works for everyone.",
+        "money": "Home and holiday choices may bring several little costs. Review what you already have before buying more and decide together which additions matter.",
+        "health": "Protect a pocket of quiet time after a socially full day. A familiar activity can help you settle before taking on the next commitment."
       },
       "kh": {
-        "summary": "ការទទួលខុសត្រូវដែលធ្លាប់មានអាចកាន់តែងាយស្រួល ពេលបែងចែកវាជាផ្នែកតូចៗ។ បញ្ចប់ផ្នែកមួយសិន រួចសម្រេចថាផែនការដែលនៅសល់ត្រូវធំដូចមុនឬអត់។",
-        "love": "ការសួរសុខទុក្ខដោយយកចិត្តទុកដាក់អាចបើកផ្លូវឱ្យសន្ទនាស្មោះត្រង់ជាងមុន។ ចែករំលែកអ្វីដែលកំពុងគិត ដោយមិនរំពឹងឱ្យម្ខាងទៀតដោះស្រាយភ្លាមៗ។",
-        "career": "នរណាម្នាក់អាចពេញចិត្តនឹងព័ត៌មានថ្មីដែលច្បាស់ ជាងការពន្យល់វែងឆ្ងាយ។ ប្រាប់អ្វីដែលរួចរាល់ អ្វីដែលមិនទាន់ច្បាស់ និងពេលដែលអ្នកអាចតាមដានបន្ត។",
-        "money": "ផែនការពាក់ព័ន្ធនឹងផ្ទះអាចនាំឱ្យមានចំណាយតូចៗច្រើន។ ពិនិត្យបញ្ជីមុនទិញសម្ភារៈ ហើយមើលថាអ្វីអាចយកមកប្រើឡើងវិញ ឬពន្យារពេលបាន។",
-        "health": "អ្នកអាចមានអារម្មណ៍ល្អជាងមុន បើមានពេលស្ងប់នៅកណ្តាលសប្តាហ៍រវល់។ រក្សាពេលផ្ទាល់ខ្លួនបន្តិច ហើយធ្វើអ្វីដែលធ្លាប់ជួយឱ្យអ្នកសម្រាក។"
+        "summary": "ការទទួលខុសត្រូវដែលធ្លាប់មានអាចគ្រប់គ្រងបានងាយជាងមុន បើសម្រេចថាអ្វីអាចរង់ចាំបាន។ ជ្រើសការងារមួយដើម្បីបញ្ចប់ឱ្យរួច ហើយទុកការងារផ្សេងជាមួយជំហានបន្ទាប់ដែលច្បាស់។",
+        "love": "ការនៅក្បែរគ្នាអាចមានន័យជាងការរកពាក្យល្អឥតខ្ចោះ។ ប្រាប់នរណាម្នាក់ថាអ្នកមានពេលស្តាប់ ហើយទុកឱ្យការសន្ទនាដំណើរការតាមល្បឿនរបស់វា។",
+        "career": "ការតាមដានដោយយកចិត្តទុកដាក់អាចធ្វើឱ្យការសហការរលូនជាងមុន។ ចែករំលែកព័ត៌មានដែលបានប្រែប្រួល រួចសួរថាផែនការថ្មីនៅតែសមសម្រាប់គ្រប់គ្នាឬទេ។",
+        "money": "ជម្រើសពាក់ព័ន្ធផ្ទះនិងថ្ងៃឈប់សម្រាកអាចនាំចំណាយតូចៗជាច្រើន។ ពិនិត្យរបស់ដែលមានស្រាប់មុនទិញបន្ថែម ហើយសម្រេចជាមួយគ្នាថាអ្វីសំខាន់ពិត។",
+        "health": "រក្សាពេលស្ងប់បន្តិចបន្ទាប់ពីថ្ងៃដែលជួបមនុស្សច្រើន។ សកម្មភាពដែលធ្លាប់ស្គាល់អាចជួយឱ្យអារម្មណ៍នឹងនរមុនទទួលការងារបន្ទាប់។"
       },
-      "luckyNumber": 46,
+      "luckyNumber": 54,
       "bestDay": "monday",
       "scores": {
-        "love": 85,
-        "career": 74,
-        "money": 78,
-        "health": 87,
-        "luck": 80
+        "love": 88,
+        "career": 77,
+        "money": 79,
+        "health": 85,
+        "luck": 82
       }
     },
     {
       "sign": "leo",
       "en": {
-        "summary": "A task that has been waiting for a decision may finally become clearer. Compare the options with your real priorities, then choose a direction you can explain simply.",
-        "love": "Warmth is easy to notice when it includes appreciation. Tell someone what you value about the way they showed up, rather than assuming they already know.",
-        "career": "Your confidence can help a team get started, while a clear handoff helps the work continue. Name the next owner and leave them room to shape the details.",
-        "money": "A social invitation or celebration may involve costs beyond the first estimate. Decide what feels comfortable before you commit, and let your presence matter more than the extras.",
-        "health": "Balance an energetic plan with a quieter pause. A little time away from the spotlight can help you notice what you need next."
+        "summary": "Recognition may come through work you have already done rather than a brand-new display. Share the result clearly and credit the people who helped bring it together.",
+        "love": "Make appreciation specific this week. Mention one small thing the other person did that made your day easier, and let them know it stayed with you.",
+        "career": "A group may look to you for direction when plans become noisy. Offer a concise next step, then invite another person to take ownership of the follow-through.",
+        "money": "A celebration can feel generous without becoming an expensive production. Choose the part that makes the gathering meaningful and keep optional extras within your limit.",
+        "health": "Leave a little room for rest after an energetic stretch. You can enjoy the spotlight more when you are not carrying every detail alone."
       },
       "kh": {
-        "summary": "ការងារមួយដែលរង់ចាំការសម្រេចចិត្តអាចចាប់ផ្តើមច្បាស់ជាងមុន។ ប្រៀបធៀបជម្រើសជាមួយអាទិភាពពិតរបស់អ្នក រួចជ្រើសទិសដៅដែលអាចពន្យល់បានសាមញ្ញ។",
-        "love": "ភាពកក់ក្តៅបង្ហាញច្បាស់ ពេលមានការកោតសរសើរផងដែរ។ ប្រាប់នរណាម្នាក់ថាអ្នកឱ្យតម្លៃចំពោះរបៀបដែលគេបាននៅក្បែរ ជាជាងគិតថាគេដឹងស្រាប់។",
-        "career": "ភាពជឿជាក់របស់អ្នកអាចជួយឱ្យក្រុមចាប់ផ្តើម ខណៈការប្រគល់ការងារច្បាស់ជួយឱ្យដំណើរការបន្ត។ បញ្ជាក់អ្នកទទួលជំហានបន្ទាប់ ហើយទុកឱ្យគេរៀបចំលម្អិតតាមសមរម្យ។",
-        "money": "ការអញ្ជើញឬពិធីជួបជុំអាចមានចំណាយលើសពីការប៉ាន់ស្មានដំបូង។ សម្រេចថាអ្វីសមស្របសម្រាប់អ្នក មុនយល់ព្រម ហើយឱ្យវត្តមានរបស់អ្នកមានន័យជាងការចំណាយបន្ថែម។",
-        "health": "ផ្គូផ្គងផែនការដែលសកម្មជាមួយការផ្អាកស្ងប់មួយ។ ពេលខ្លះនៅឆ្ងាយពីការយកចិត្តទុកដាក់បន្តិច អាចជួយឱ្យដឹងថាអ្វីដែលអ្នកត្រូវការបន្ទាប់។"
+        "summary": "ការទទួលស្គាល់អាចកើតពីការងារដែលអ្នកបានធ្វើរួច ជាជាងការបង្ហាញថ្មីមួយ។ ចែករំលែកលទ្ធផលឱ្យច្បាស់ ហើយកោតសរសើរអ្នកដែលបានជួយបំពេញការងារនោះ។",
+        "love": "បង្ហាញការកោតសរសើរឱ្យជាក់លាក់ក្នុងសប្តាហ៍នេះ។ រំលឹករឿងតូចមួយដែលម្ខាងទៀតបានធ្វើហើយធ្វើឱ្យថ្ងៃអ្នកងាយស្រួល រួចប្រាប់ថាអ្នកនៅចងចាំវា។",
+        "career": "ក្រុមអាចរំពឹងឱ្យអ្នកបង្ហាញទិសដៅ ពេលផែនការចាប់ផ្តើមច្របូកច្របល់។ ស្នើជំហានបន្ទាប់ឱ្យខ្លីច្បាស់ រួចអញ្ជើញអ្នកផ្សេងទទួលខុសត្រូវលើការបន្ត។",
+        "money": "ពិធីជួបជុំអាចមានភាពសប្បាយ ដោយមិនចាំបាច់ចំណាយច្រើន។ ជ្រើសផ្នែកដែលធ្វើឱ្យការជួបជុំមានន័យ ហើយកំណត់ចំណាយបន្ថែមតាមព្រំដែនរបស់អ្នក។",
+        "health": "ទុកពេលសម្រាកបន្តិចបន្ទាប់ពីរយៈពេលសកម្ម។ អ្នកអាចរីករាយនឹងការចាប់អារម្មណ៍ពីអ្នកដទៃបានជាងមុន ពេលមិនទទួលបន្ទុកគ្រប់លម្អិតម្នាក់ឯង។"
       },
-      "luckyNumber": 58,
+      "luckyNumber": 11,
       "bestDay": "sunday",
       "scores": {
-        "love": 80,
-        "career": 88,
-        "money": 77,
-        "health": 72,
-        "luck": 86
+        "love": 81,
+        "career": 90,
+        "money": 83,
+        "health": 74,
+        "luck": 87
       }
     },
     {
       "sign": "virgo",
       "en": {
-        "summary": "A useful edit may improve a plan more than another round of preparation. Decide what must be accurate, what can remain flexible, and share the simpler version with everyone involved.",
-        "love": "Care can show up in practical details, but leave room for kindness that is not tied to getting everything right. A relaxed conversation may be more valuable than a perfect plan.",
-        "career": "A teammate may benefit from seeing how you organized a complicated task. Share the method and invite them to adapt it rather than taking every detail back into your hands.",
-        "money": "Review automatic or recurring expenses alongside this week’s commitments. A quick check can help you spot a cost that no longer fits your routine.",
-        "health": "Your schedule does not need to be optimized at every moment. Set aside an unplanned break and let it stay open instead of filling it with another errand."
+        "summary": "A small improvement may matter more than another round of checking. Decide which details genuinely need attention and let the rest be good enough for now.",
+        "love": "Practical support can be caring, but ask before stepping in to solve a problem. The other person may want help, a listening ear, or simply company.",
+        "career": "Your notes can help a group avoid repeated discussions. Capture the decision and who owns the next action, then share it while the details are fresh.",
+        "money": "Several end-of-year tasks may each seem urgent. Review dates and costs together so you can make a sensible order instead of reacting to every reminder.",
+        "health": "Your time does not have to be productive to be worthwhile. Keep one break free of errands and let your thoughts settle."
       },
       "kh": {
-        "summary": "ការកែសម្រួលមានប្រយោជន៍មួយអាចធ្វើឱ្យផែនការល្អជាងការរៀបចំបន្ថែមម្តងទៀត។ សម្រេចថាអ្វីត្រូវតែត្រឹមត្រូវ អ្វីអាចបត់បែនបាន ហើយចែករំលែកកំណែសាមញ្ញជាមួយអ្នកពាក់ព័ន្ធ។",
-        "love": "ការយកចិត្តទុកដាក់អាចបង្ហាញតាមរឿងជាក់ស្តែង ប៉ុន្តែទុកកន្លែងសម្រាប់ភាពទន់ភ្លន់ដែលមិនទាមទារឱ្យអ្វីៗល្អឥតខ្ចោះ។ ការសន្ទនាស្រួលមួយអាចមានតម្លៃជាងផែនការល្អឥតខ្ចោះ។",
-        "career": "មិត្តរួមការងារអាចទទួលប្រយោជន៍ពីការដឹងថាអ្នករៀបចំការងារស្មុគស្មាញយ៉ាងដូចម្តេច។ ចែករំលែកវិធីសាស្ត្រ ហើយអនុញ្ញាតឱ្យគេកែតាមរបៀបរបស់គេ ជាជាងយកអ្វីៗមកធ្វើវិញទាំងអស់។",
-        "money": "ពិនិត្យការចំណាយស្វ័យប្រវត្តិឬប្រចាំជាមួយកាតព្វកិច្ចក្នុងសប្តាហ៍នេះ។ ការមើលខ្លីមួយអាចជួយរកការចំណាយដែលមិនសមនឹងទម្លាប់បច្ចុប្បន្ន។",
-        "health": "កាលវិភាគមិនចាំបាច់ត្រូវរៀបចំឱ្យមានប្រសិទ្ធភាពគ្រប់ពេលទេ។ ទុកចន្លោះសម្រាកដែលមិនបានគ្រោង ហើយកុំប្រញាប់បំពេញវាដោយកិច្ចការថ្មី។"
+        "summary": "ការកែលម្អតូចមួយអាចមានតម្លៃជាងការត្រួតពិនិត្យម្តងហើយម្តងទៀត។ សម្រេចថាលម្អិតណាត្រូវការការយកចិត្តទុកដាក់ពិត ហើយទុករឿងផ្សេងឱ្យល្អគ្រប់គ្រាន់សិន។",
+        "love": "ការជួយរឿងជាក់ស្តែងអាចបង្ហាញការយកចិត្តទុកដាក់ ប៉ុន្តែសួរមុនចូលដោះស្រាយបញ្ហា។ ម្ខាងទៀតអាចចង់បានជំនួយ អ្នកស្តាប់ ឬគ្រាន់តែចង់ឱ្យអ្នកនៅក្បែរ។",
+        "career": "កំណត់ត្រារបស់អ្នកអាចជួយក្រុមជៀសវាងការពិភាក្សារឿងដដែលៗ។ កត់សេចក្តីសម្រេចនិងអ្នកទទួលជំហានបន្ទាប់ រួចចែករំលែកពេលព័ត៌មាននៅថ្មី។",
+        "money": "ការងារចុងឆ្នាំជាច្រើនអាចមើលទៅបន្ទាន់ដូចគ្នា។ ពិនិត្យថ្ងៃកំណត់និងចំណាយជាមួយគ្នា ដើម្បីរៀបលំដាប់សមហេតុផល ជាជាងប្រតិកម្មតាមការរំលឹកនីមួយៗ។",
+        "health": "ពេលវេលារបស់អ្នកមិនចាំបាច់ត្រូវមានផលិតភាពគ្រប់ពេលទើបមានតម្លៃទេ។ ទុកពេលសម្រាកមួយដោយគ្មានកិច្ចការរត់ការ ហើយឱ្យគំនិតបានស្ងប់។"
       },
-      "luckyNumber": 31,
-      "bestDay": "tuesday",
+      "luckyNumber": 73,
+      "bestDay": "wednesday",
       "scores": {
-        "love": 77,
-        "career": 85,
-        "money": 89,
-        "health": 83,
-        "luck": 75
+        "love": 76,
+        "career": 84,
+        "money": 91,
+        "health": 85,
+        "luck": 78
       }
     },
     {
       "sign": "libra",
       "en": {
-        "summary": "A choice involving other people may call for a boundary as much as a compromise. State what you can offer, then let the group work with a realistic version of the plan.",
-        "love": "A direct but gentle conversation can clear up a small misunderstanding. Ask what the other person meant before filling in the gaps yourself.",
-        "career": "Your ability to bring people together is useful when the goal is specific. Help the group agree on one outcome before debating how to reach it.",
-        "money": "Shared plans can make it easy to overlook small costs. Put the expected amounts in one place so you can decide together what feels worthwhile.",
-        "health": "Choose one restful activity that belongs to you, even if the week is full of social plans. Quiet time can make later conversations feel more balanced."
+        "summary": "A shared decision may become easier if everyone names what matters most. Help the group compare those priorities before trying to find a compromise.",
+        "love": "Warmth can return to a conversation after a simple clarification. Say what you understood, then give the other person room to explain their meaning.",
+        "career": "You may be asked to coordinate between different opinions. Keep the discussion on the common outcome and note where the team already agrees.",
+        "money": "A social plan can grow once extra invitations arrive. Review the cost and timing before saying yes, and suggest a simpler version if that fits better.",
+        "health": "Balance the time you give others with a plan that restores you. A calm hour with a book, music, or a quiet walk can make the week feel more even."
       },
       "kh": {
-        "summary": "ជម្រើសដែលពាក់ព័ន្ធនឹងអ្នកដទៃអាចត្រូវការព្រំដែនច្បាស់ ដូចនឹងការសម្របសម្រួលដែរ។ ប្រាប់ថាអ្នកអាចជួយអ្វីបាន រួចទុកឱ្យក្រុមរៀបចំផែនការដែលអាចអនុវត្តបាន។",
-        "love": "ការសន្ទនាត្រង់តែទន់ភ្លន់អាចជួយបំភ្លឺការយល់ច្រឡំតូចមួយ។ សួរម្ខាងទៀតថាមានន័យយ៉ាងណា មុនសន្និដ្ឋានដោយខ្លួនឯង។",
-        "career": "សមត្ថភាពប្រមូលមនុស្សរបស់អ្នកមានប្រយោជន៍ ពេលគោលដៅជាក់លាក់។ ជួយក្រុមព្រមព្រៀងលើលទ្ធផលមួយសិន មុនជជែកពីវិធីសម្រេចវា។",
-        "money": "ផែនការរួមអាចធ្វើឱ្យយើងមើលរំលងចំណាយតូចៗ។ កត់ចំនួនដែលរំពឹងទុកនៅកន្លែងតែមួយ ដើម្បីសម្រេចជាមួយគ្នាថាអ្វីសមនឹងចំណាយ។",
-        "health": "ជ្រើសសកម្មភាពសម្រាកមួយដែលជាពេលផ្ទាល់ខ្លួន ទោះសប្តាហ៍នេះមានការជួបជុំច្រើនក៏ដោយ។ ពេលស្ងប់អាចធ្វើឱ្យការសន្ទនាបន្ទាប់មានតុល្យភាពជាងមុន។"
+        "summary": "ការសម្រេចចិត្តរួមអាចងាយជាងមុន បើមនុស្សគ្រប់គ្នាប្រាប់អ្វីដែលសំខាន់បំផុតសម្រាប់ខ្លួន។ ជួយក្រុមប្រៀបធៀបអាទិភាពទាំងនោះ មុនស្វែងរកចំណុចកណ្តាល។",
+        "love": "ភាពកក់ក្តៅអាចត្រឡប់មកការសន្ទនាវិញ បន្ទាប់ពីការបញ្ជាក់សាមញ្ញមួយ។ ប្រាប់អ្វីដែលអ្នកបានយល់ រួចទុកកន្លែងឱ្យម្ខាងទៀតពន្យល់អត្ថន័យរបស់គេ។",
+        "career": "អ្នកអាចត្រូវសម្របសម្រួលមតិយោបល់ខុសៗគ្នា។ រក្សាការពិភាក្សាឱ្យនៅលើលទ្ធផលរួម ហើយកត់ចំណុចដែលក្រុមបានយល់ស្របរួច។",
+        "money": "ផែនការជួបជុំអាចរីកធំ ពេលមានការអញ្ជើញបន្ថែម។ ពិនិត្យចំណាយនិងពេលវេលាមុនឆ្លើយយល់ព្រម ហើយស្នើកំណែងាយជាងបើវាសមរម្យជាង។",
+        "health": "ផ្គូផ្គងពេលវេលាដែលអ្នកផ្តល់ឱ្យអ្នកដទៃជាមួយផែនការដែលជួយឱ្យខ្លួនឯងសម្រាក។ ម៉ោងស្ងប់ជាមួយសៀវភៅ តន្ត្រី ឬការដើរលំហែកាយអាចនាំតុល្យភាពមកសប្តាហ៍នេះ។"
       },
-      "luckyNumber": 9,
+      "luckyNumber": 26,
       "bestDay": "saturday",
       "scores": {
-        "love": 88,
-        "career": 78,
-        "money": 76,
-        "health": 81,
-        "luck": 79
+        "love": 89,
+        "career": 80,
+        "money": 79,
+        "health": 83,
+        "luck": 77
       }
     },
     {
       "sign": "scorpio",
       "en": {
-        "summary": "A private concern may become easier to handle once you decide what can be shared and with whom. You do not have to explain everything at once; a clear first sentence is enough.",
-        "love": "Trust grows through consistent small actions. Let someone know what you can reliably do this week, and follow through at the pace you agreed on.",
-        "career": "A difficult work issue may need facts separated from assumptions. Write down what is known, then ask the focused question that can move the discussion forward.",
-        "money": "A quiet review of upcoming obligations can help you avoid a rushed choice later. Set a limit for optional spending before the busiest days begin.",
-        "health": "When a day feels intense, give yourself time to transition instead of carrying every conversation into the next task. A familiar calming routine may help."
+        "summary": "A complicated matter may become clearer after you separate what you know from what you suspect. Start with the confirmed details and decide what question is still unanswered.",
+        "love": "Reliability is powerful when it leaves room for honest limits. Tell someone what you can manage this week, and be direct if your capacity changes.",
+        "career": "Focused work can move forward once the decision path is visible. Identify who can approve the next step and bring them a concise summary of the options.",
+        "money": "Review shared plans before committing to an extra cost. A calm conversation about what each person values can prevent assumptions from becoming tension.",
+        "health": "Choose a quiet transition after a demanding conversation or task. A little space can help you meet the next part of the week with more patience."
       },
       "kh": {
-        "summary": "កង្វល់ផ្ទាល់ខ្លួនអាចងាយដោះស្រាយជាងមុន ពេលសម្រេចថាអាចចែករំលែកជាមួយអ្នកណា និងអ្វីខ្លះ។ មិនចាំបាច់ពន្យល់គ្រប់យ៉ាងភ្លាមទេ ប្រយោគចាប់ផ្តើមច្បាស់មួយគ្រប់គ្រាន់ហើយ។",
-        "love": "ទំនុកចិត្តកើនឡើងតាមរយៈសកម្មភាពតូចៗដែលធ្វើបានជាប់លាប់។ ប្រាប់នរណាម្នាក់ថាអ្នកអាចជួយអ្វីបានក្នុងសប្តាហ៍នេះ ហើយធ្វើតាមពេលវេលាដែលបានព្រមព្រៀង។",
-        "career": "បញ្ហាការងារលំបាកអាចត្រូវការបំបែកការពិតពីការសន្និដ្ឋាន។ កត់អ្វីដែលដឹងរួច ហើយសួរសំណួរជាក់លាក់ដែលជួយឱ្យការពិភាក្សាបន្តទៅមុខ។",
-        "money": "ការពិនិត្យកាតព្វកិច្ចខាងមុខដោយស្ងប់អាចជួយជៀសវាងការសម្រេចប្រញាប់នៅពេលក្រោយ។ កំណត់ព្រំដែនការចំណាយមិនចាំបាច់ មុនថ្ងៃរវល់ចាប់ផ្តើម។",
-        "health": "ពេលថ្ងៃណាមួយមានអារម្មណ៍តានតឹង ទុកពេលប្តូរអារម្មណ៍ មុនចូលកិច្ចការបន្ទាប់។ ទម្លាប់ស្ងប់ដែលធ្លាប់ស្គាល់អាចជួយឱ្យអ្នកធូរស្រាល។"
+        "summary": "រឿងស្មុគស្មាញអាចច្បាស់ជាងមុន ពេលបំបែកអ្វីដែលដឹងពីអ្វីដែលគ្រាន់តែសង្ស័យ។ ចាប់ផ្តើមពីព័ត៌មានដែលបានបញ្ជាក់ ហើយសម្រេចថាសំណួរណានៅមិនទាន់មានចម្លើយ។",
+        "love": "ភាពអាចទុកចិត្តបានមានឥទ្ធិពលល្អ ពេលកំណត់ព្រំដែនដោយស្មោះត្រង់ផង។ ប្រាប់នរណាម្នាក់ថាអ្នកអាចជួយអ្វីបានក្នុងសប្តាហ៍នេះ ហើយនិយាយឱ្យច្បាស់បើសមត្ថភាពរបស់អ្នកប្រែប្រួល។",
+        "career": "ការងារដែលផ្តោតអារម្មណ៍អាចបន្តទៅមុខ ពេលផ្លូវសម្រេចចិត្តមើលឃើញច្បាស់។ រកអ្នកដែលអាចអនុម័តជំហានបន្ទាប់ ហើយបង្ហាញជម្រើសជាសេចក្តីសង្ខេបខ្លី។",
+        "money": "ពិនិត្យផែនការរួមមុនយល់ព្រមលើចំណាយបន្ថែម។ ការសន្ទនាស្ងប់អំពីអ្វីដែលមនុស្សម្នាក់ៗឱ្យតម្លៃអាចជួយជៀសវាងការសន្និដ្ឋានខុស។",
+        "health": "ជ្រើសពេលស្ងប់មួយបន្ទាប់ពីការសន្ទនាឬការងារដែលទាមទារកម្លាំង។ ចន្លោះពេលបន្តិចអាចជួយឱ្យជួបផ្នែកបន្ទាប់នៃសប្តាហ៍ដោយអត់ធ្មត់ជាងមុន។"
       },
-      "luckyNumber": 62,
+      "luckyNumber": 90,
       "bestDay": "thursday",
       "scores": {
-        "love": 84,
-        "career": 82,
-        "money": 86,
-        "health": 75,
-        "luck": 88
+        "love": 85,
+        "career": 83,
+        "money": 88,
+        "health": 77,
+        "luck": 90
       }
     },
     {
       "sign": "sagittarius",
       "en": {
-        "summary": "An idea for a larger plan may be exciting, but it will benefit from a grounded first step. Check the time and resources available before inviting others to join.",
-        "love": "Sharing a story can bring fresh energy to a connection. Make sure to leave room for the other person’s version too; mutual curiosity makes the moment richer.",
-        "career": "A meeting or collaboration could open a useful path if expectations are clear. Ask what success looks like and agree on a checkpoint before the work expands.",
-        "money": "Travel or holiday plans can gather hidden costs. Compare the full trip or event budget rather than focusing only on the headline price.",
-        "health": "Keep some flexibility in your week, but choose one reliable anchor such as a regular meal or walk. A familiar rhythm can support the adventures around it."
+        "summary": "An invitation or new idea may compete with plans already in motion. Check your available time first and choose the opportunity that still leaves room to follow through.",
+        "love": "A shared laugh can make space for a more meaningful conversation. Bring up a small memory you both enjoy and ask what you would like to repeat together.",
+        "career": "Momentum is useful when it has a clear destination. Agree on the outcome before adding tasks, and revisit the plan if the scope starts to grow.",
+        "money": "Travel, meals, and seasonal gatherings can blur together in the budget. Track the full cost of each plan so a pleasant week does not create a surprise later.",
+        "health": "Give yourself both movement and downtime. A flexible day with one dependable anchor may feel better than a schedule packed from morning to night."
       },
       "kh": {
-        "summary": "គំនិតសម្រាប់ផែនការធំអាចគួរឱ្យរំភើប ប៉ុន្តែត្រូវការជំហានដំបូងដែលអាចអនុវត្តបាន។ ពិនិត្យពេលវេលានិងធនធានដែលមាន មុនអញ្ជើញអ្នកដទៃចូលរួម។",
-        "love": "ការចែករំលែករឿងរ៉ាវអាចនាំភាពស្រស់ស្រាយមកទំនាក់ទំនង។ ទុកកន្លែងឱ្យម្ខាងទៀតចែករំលែកបទពិសោធន៍ផង ព្រោះការចង់ដឹងគ្នាទៅវិញទៅមកធ្វើឱ្យពេលនោះមានន័យជាង។",
-        "career": "ការប្រជុំឬសហការអាចបើកផ្លូវមានប្រយោជន៍ ប្រសិនបើការរំពឹងទុកច្បាស់។ សួរថាលទ្ធផលជោគជ័យមានលក្ខណៈដូចម្តេច ហើយព្រមព្រៀងពេលពិនិត្យមុនការងាររីកធំ។",
-        "money": "ផែនការធ្វើដំណើរឬពិធីអាចមានចំណាយលាក់កំបាំង។ ប្រៀបធៀបថវិកាទាំងមូល ជាជាងមើលតែតម្លៃដែលបង្ហាញដំបូង។",
-        "health": "រក្សាភាពបត់បែនក្នុងសប្តាហ៍នេះ ប៉ុន្តែជ្រើសចំណុចទម្លាប់មួយឱ្យថេរ ដូចជាពេលញ៉ាំអាហារ ឬដើរលេង។ ចង្វាក់ដែលស្គាល់អាចជួយទ្រទ្រង់ផែនការថ្មីៗ។"
+        "summary": "ការអញ្ជើញឬគំនិតថ្មីអាចប្រកួតប្រជែងនឹងផែនការដែលកំពុងដំណើរការ។ ពិនិត្យពេលទំនេរជាមុន ហើយជ្រើសឱកាសដែលនៅតែទុកពេលឱ្យអ្នកអនុវត្តតាមការសន្យា។",
+        "love": "ការសើចជាមួយគ្នាអាចបើកផ្លូវឱ្យសន្ទនាដែលមានន័យជាងមុន។ រំលឹកអនុស្សាវរីយ៍តូចមួយដែលអ្នកទាំងពីរចូលចិត្ត ហើយសួរថាចង់ធ្វើវាម្តងទៀតពេលណា។",
+        "career": "ភាពរីកចម្រើនមានប្រយោជន៍ ពេលមានទិសដៅច្បាស់។ ព្រមព្រៀងលើលទ្ធផលសិន មុនបន្ថែមកិច្ចការ ហើយពិនិត្យផែនការវិញបើវិសាលភាពចាប់ផ្តើមធំឡើង។",
+        "money": "ការធ្វើដំណើរ អាហារ និងការជួបជុំតាមរដូវអាចធ្វើឱ្យថវិកាមើលទៅច្របូកច្របល់។ កត់ចំណាយទាំងមូលរបស់ផែនការនីមួយៗ ដើម្បីជៀសវាងការភ្ញាក់ផ្អើលពេលក្រោយ។",
+        "health": "ទុកកន្លែងទាំងសម្រាប់ចលនានិងពេលសម្រាក។ ថ្ងៃដែលបត់បែនបាន និងមានទម្លាប់ថេរមួយ អាចស្រួលជាងកាលវិភាគពេញពីព្រឹកដល់យប់។"
       },
-      "luckyNumber": 45,
+      "luckyNumber": 7,
       "bestDay": "sunday",
       "scores": {
-        "love": 81,
-        "career": 87,
-        "money": 74,
-        "health": 80,
-        "luck": 82
+        "love": 83,
+        "career": 88,
+        "money": 81,
+        "health": 74,
+        "luck": 86
       }
     },
     {
       "sign": "capricorn",
       "en": {
-        "summary": "A long-term goal may feel more manageable when you define what counts as progress this week. Choose a milestone you can actually review, not just a bigger target.",
-        "love": "Being dependable does not mean carrying every responsibility alone. Tell someone where you could use cooperation and agree on a clear division of effort.",
-        "career": "A practical conversation about scope can protect a team from avoidable rework. Confirm the deadline, the decision maker, and which details can be refined later.",
-        "money": "A steady budget review can make year-end plans less stressful. Compare expected costs with what you have already committed to and adjust early if needed.",
-        "health": "You may be tempted to fill free time with another useful task. Leave one evening lighter so rest and relationships are not treated as leftovers."
+        "summary": "A steady review can show how much progress you have already made. Mark one completed milestone and choose a realistic next step for the final stretch of the year.",
+        "love": "Dependability is easier to sustain when responsibilities are shared. Ask for a clear contribution from someone close instead of quietly taking over every detail.",
+        "career": "Work may call for a decision between a polished result and a timely one. Confirm what quality level is required, then protect the time needed to deliver it.",
+        "money": "Year-end commitments can crowd out unplanned costs. List what is already booked and set aside a modest margin before agreeing to anything else.",
+        "health": "Your sense of duty may keep the week moving, but rest deserves a place on the calendar too. Let one evening stay lighter than usual."
       },
       "kh": {
-        "summary": "គោលដៅរយៈពេលវែងអាចកាន់តែងាយគ្រប់គ្រង ពេលកំណត់ថាវឌ្ឍនភាពក្នុងសប្តាហ៍នេះមើលទៅដូចម្តេច។ ជ្រើសចំណុចសម្រេចមួយដែលអាចពិនិត្យបានពិត មិនមែនគ្រាន់តែគោលដៅធំជាងមុន។",
-        "love": "ការជាមនុស្សអាចទុកចិត្តបានមិនមានន័យថាត្រូវទទួលខុសត្រូវគ្រប់យ៉ាងម្នាក់ឯងទេ។ ប្រាប់នរណាម្នាក់ថាត្រូវការការសហការត្រង់ណា ហើយបែងចែកការខិតខំឱ្យច្បាស់។",
-        "career": "ការពិភាក្សាជាក់ស្តែងអំពីវិសាលភាពការងារអាចជួយក្រុមជៀសវាងការធ្វើឡើងវិញ។ បញ្ជាក់ថ្ងៃកំណត់ អ្នកសម្រេចចិត្ត និងចំណុចដែលអាចកែលម្អនៅពេលក្រោយ។",
-        "money": "ការពិនិត្យថវិកាទៀងទាត់អាចធ្វើឱ្យផែនការចុងឆ្នាំមិនសូវតានតឹង។ ប្រៀបធៀបចំណាយរំពឹងទុកជាមួយអ្វីដែលបានសន្យារួច ហើយកែសម្រួលមុនបើចាំបាច់។",
-        "health": "អ្នកអាចចង់បំពេញពេលទំនេរដោយកិច្ចការមានប្រយោជន៍មួយទៀត។ ទុកល្ងាចមួយឱ្យស្រាល ដើម្បីកុំឱ្យការសម្រាកនិងទំនាក់ទំនងក្លាយជារឿងធ្វើក្រោយគេ។"
+        "summary": "ការពិនិត្យវឌ្ឍនភាពដោយស្ងប់អាចបង្ហាញថាអ្នកបានសម្រេចច្រើនប៉ុណ្ណា។ សម្គាល់ជំហានមួយដែលបានបញ្ចប់ ហើយជ្រើសជំហានបន្ទាប់ដែលអាចធ្វើបានសម្រាប់ចុងឆ្នាំ។",
+        "love": "ការទុកចិត្តគ្នាអាចរក្សាបានយូរ ពេលបែងចែកការទទួលខុសត្រូវ។ ស្នើឱ្យមនុស្សជិតស្និទ្ធជួយផ្នែកមួយឱ្យច្បាស់ ជាជាងស្ងាត់ៗទទួលគ្រប់លម្អិតម្នាក់ឯង។",
+        "career": "ការងារអាចតម្រូវឱ្យជ្រើសរវាងលទ្ធផលដែលរៀបចំល្អ និងលទ្ធផលដែលទាន់ពេល។ បញ្ជាក់កម្រិតគុណភាពដែលត្រូវការ រួចការពារពេលវេលាដើម្បីបញ្ចប់វា។",
+        "money": "កាតព្វកិច្ចចុងឆ្នាំអាចបំពេញពេលវេលាដែលគួរទុកសម្រាប់ចំណាយមិនបានគ្រោង។ កត់អ្វីដែលបានកក់រួច ហើយទុកថវិកាបម្រុងបន្តិចមុនយល់ព្រមលើរឿងផ្សេង។",
+        "health": "ការទទួលខុសត្រូវរបស់អ្នកអាចជួយឱ្យសប្តាហ៍ដំណើរការ ប៉ុន្តែការសម្រាកក៏គួរមានកន្លែងក្នុងកាលវិភាគដែរ។ ទុកល្ងាចមួយឱ្យស្រាលជាងធម្មតា។"
       },
-      "luckyNumber": 71,
+      "luckyNumber": 41,
       "bestDay": "monday",
       "scores": {
-        "love": 79,
-        "career": 91,
-        "money": 83,
-        "health": 86,
-        "luck": 73
+        "love": 78,
+        "career": 87,
+        "money": 90,
+        "health": 88,
+        "luck": 75
       }
     },
     {
       "sign": "aquarius",
       "en": {
-        "summary": "A different approach may be worth testing, but keep the experiment small enough to learn from. Notice what works for the people involved, not just what feels novel.",
-        "love": "A shared interest can make a conversation easier to begin. Invite someone to show you what they have been exploring, and offer your own perspective without turning it into a debate.",
-        "career": "Your original thinking may help a group see another route. Connect the idea to one concrete example so others can judge how it might work in practice.",
-        "money": "An appealing new tool or service may not be necessary for your current goals. Check whether an existing option already covers the need before signing up.",
-        "health": "Take a break from constant updates and give yourself a stretch of uninterrupted attention. A simple offline activity can feel refreshing."
+        "summary": "A fresh perspective may help with a problem that has become routine. Test the idea with one small change and ask the people affected what they notice.",
+        "love": "Connection can begin with sharing something you have recently learned. Invite the other person’s view, even if it changes the direction you expected the conversation to take.",
+        "career": "Your best contribution may be a simple system that helps everyone participate. Keep the process easy to understand and review it after the first attempt.",
+        "money": "A new subscription or gadget may sound useful during a busy season. Check whether you already have a tool that meets the same need before adding another charge.",
+        "health": "Step away from group messages for a little while. A calm activity on your own can make it easier to return with fresh attention."
       },
       "kh": {
-        "summary": "វិធីសាស្ត្រផ្សេងមួយអាចគួរសាកល្បង ប៉ុន្តែរក្សាការសាកល្បងឱ្យតូច ដើម្បីអាចរៀនពីលទ្ធផល។ មើលថាវិធីណាដំណើរការល្អសម្រាប់អ្នកពាក់ព័ន្ធ មិនមែនតែអ្វីដែលថ្មីប៉ុណ្ណោះ។",
-        "love": "ចំណាប់អារម្មណ៍រួមអាចធ្វើឱ្យចាប់ផ្តើមសន្ទនាងាយ។ អញ្ជើញនរណាម្នាក់បង្ហាញអ្វីដែលគេកំពុងស្វែងយល់ ហើយចែករំលែកទស្សនៈរបស់អ្នកដោយមិនបម្លែងវាទៅជាការជជែកឈ្នះចាញ់។",
-        "career": "ការគិតប្លែករបស់អ្នកអាចជួយក្រុមឃើញផ្លូវផ្សេង។ ភ្ជាប់គំនិតនោះទៅឧទាហរណ៍ជាក់ស្តែងមួយ ដើម្បីឱ្យអ្នកដទៃវាយតម្លៃថាអាចប្រើបានយ៉ាងណា។",
-        "money": "ឧបករណ៍ឬសេវាថ្មីដែលគួរឱ្យចាប់អារម្មណ៍អាចមិនចាំបាច់សម្រាប់គោលដៅឥឡូវនេះទេ។ ពិនិត្យថាជម្រើសដែលមានស្រាប់អាចបំពេញតម្រូវការឬអត់ មុនចុះឈ្មោះ។",
-        "health": "សម្រាកពីព័ត៌មានថ្មីៗជាប់ៗគ្នា ហើយទុកពេលមិនរំខានឱ្យខ្លួនឯងផ្តោត។ សកម្មភាពសាមញ្ញមួយដែលមិនប្រើអេក្រង់អាចធ្វើឱ្យមានអារម្មណ៍ស្រស់ស្រាយ។"
+        "summary": "ទស្សនៈថ្មីអាចជួយដោះស្រាយបញ្ហាមួយដែលក្លាយជាទម្លាប់។ សាកកែតម្រូវរឿងតូចមួយ ហើយសួរអ្នកពាក់ព័ន្ធថាពួកគេសង្កេតឃើញអ្វីខ្លះ។",
+        "love": "ទំនាក់ទំនងអាចចាប់ផ្តើមពីការចែករំលែកអ្វីដែលទើបបានរៀន។ អញ្ជើញម្ខាងទៀតផ្តល់ទស្សនៈ ទោះវាធ្វើឱ្យប្រធានបទសន្ទនាប្តូរពីអ្វីដែលអ្នករំពឹងក៏ដោយ។",
+        "career": "ការរួមចំណែកល្អបំផុតរបស់អ្នកអាចជាប្រព័ន្ធសាមញ្ញដែលជួយឱ្យគ្រប់គ្នាចូលរួម។ ធ្វើឱ្យវិធីសាស្ត្រងាយយល់ ហើយពិនិត្យវាវិញក្រោយសាកល្បងលើកដំបូង។",
+        "money": "ការជាវសេវាឬឧបករណ៍ថ្មីអាចមើលទៅមានប្រយោជន៍ក្នុងរដូវរវល់។ ពិនិត្យថាអ្នកមានឧបករណ៍ដែលបំពេញតម្រូវការដូចគ្នារួចឬនៅ មុនបន្ថែមការចំណាយ។",
+        "health": "ដកខ្លួនពីសារក្រុមមួយរយៈ។ សកម្មភាពស្ងប់ដែលធ្វើម្នាក់ឯងអាចជួយឱ្យត្រឡប់ទៅជួបអ្នកដទៃដោយមានការយកចិត្តទុកដាក់ស្រស់ថ្លា។"
       },
-      "luckyNumber": 19,
+      "luckyNumber": 16,
       "bestDay": "wednesday",
       "scores": {
-        "love": 85,
-        "career": 76,
-        "money": 90,
-        "health": 78,
-        "luck": 89
+        "love": 86,
+        "career": 78,
+        "money": 89,
+        "health": 80,
+        "luck": 91
       }
     },
     {
       "sign": "pisces",
       "en": {
-        "summary": "A creative idea may become easier to share once you give it a simple shape. Make a rough outline or sample, then ask one trusted person what feels clear and what needs context.",
-        "love": "Gentleness can coexist with directness. Say what you hope for in a kind, specific way instead of waiting for someone to infer it from your mood.",
-        "career": "A colleague may respond well to a thoughtful summary of a conversation. Write down the agreed actions and send them while everyone still remembers the details.",
-        "money": "Small comforts can add up during a busy week. Choose one treat that fits your plans rather than several quick purchases made in passing.",
-        "health": "Keep a little quiet time around your most social day. A familiar song, hobby, or calm walk can help you return to yourself."
+        "summary": "A creative thought may need a practical container to become shareable. Make a short outline, then ask a trusted person which part feels most useful to them.",
+        "love": "Kindness does not require you to guess what someone needs. Offer two simple ways you could support them and let them choose what feels right.",
+        "career": "Listening closely may help you spot an overlooked concern in a group discussion. Reflect it back in plain words before suggesting a next step.",
+        "money": "A generous plan can still respect your limits. Decide what you are comfortable contributing before invitations or requests multiply.",
+        "health": "Make time for one activity that brings quiet enjoyment without an outcome to achieve. It may help the busy week feel less crowded."
       },
       "kh": {
-        "summary": "គំនិតច្នៃប្រឌិតអាចងាយចែករំលែក ពេលអ្នករៀបវាឱ្យមានទម្រង់សាមញ្ញ។ សរសេរគ្រោងខ្លី ឬធ្វើគំរូមួយ រួចសួរមនុស្សដែលទុកចិត្តថាអ្វីច្បាស់ និងអ្វីត្រូវការបរិបទបន្ថែម។",
-        "love": "ភាពទន់ភ្លន់អាចនៅជាមួយភាពត្រង់បាន។ ប្រាប់អ្វីដែលអ្នកសង្ឃឹមដោយពាក្យល្អៗនិងជាក់លាក់ ជាជាងរង់ចាំឱ្យគេសន្និដ្ឋានពីអារម្មណ៍របស់អ្នក។",
-        "career": "មិត្តរួមការងារអាចយល់ព្រមនឹងសេចក្តីសង្ខេបការសន្ទនាដោយយកចិត្តទុកដាក់។ កត់សកម្មភាពដែលបានព្រមព្រៀង ហើយផ្ញើនៅពេលគ្រប់គ្នានៅចងចាំលម្អិត។",
-        "money": "ការថែទាំផាសុកភាពតូចៗអាចកើនឡើងក្នុងសប្តាហ៍រវល់។ ជ្រើសរបស់មួយដែលសមនឹងផែនការ ជាជាងទិញរបស់រហ័សៗជាច្រើនដោយមិនគិត។",
-        "health": "ទុកពេលស្ងប់បន្តិចជុំវិញថ្ងៃដែលជួបមនុស្សច្រើនបំផុត។ ស្តាប់បទចម្រៀងដែលស្គាល់ ធ្វើចំណង់ចំណូលចិត្ត ឬដើរលំហែកាយដើម្បីត្រឡប់មកមានអារម្មណ៍ជាខ្លួនឯងវិញ។"
+        "summary": "គំនិតច្នៃប្រឌិតអាចត្រូវការទម្រង់ជាក់ស្តែង ដើម្បីងាយចែករំលែក។ រៀបគ្រោងខ្លីមួយ រួចសួរមនុស្សដែលទុកចិត្តថាផ្នែកណាមានប្រយោជន៍បំផុតសម្រាប់គេ។",
+        "love": "ការមានចិត្តល្អមិនមានន័យថាត្រូវទាយថាម្នាក់ទៀតត្រូវការអ្វីទេ។ ផ្តល់ជម្រើសជំនួយសាមញ្ញពីរ ហើយឱ្យគេសម្រេចថាអ្វីសមរម្យ។",
+        "career": "ការស្តាប់ដោយយកចិត្តទុកដាក់អាចជួយឱ្យអ្នករកឃើញកង្វល់ដែលក្រុមមើលរំលង។ និយាយបញ្ជាក់ជាពាក្យងាយយល់សិន មុនស្នើជំហានបន្ទាប់។",
+        "money": "ផែនការដែលចិត្តទូលាយនៅតែអាចគោរពព្រំដែនរបស់អ្នកបាន។ សម្រេចថាអ្នកស្រួលរួមចំណែកប៉ុណ្ណា មុនការអញ្ជើញឬសំណើកើនឡើង។",
+        "health": "ទុកពេលសម្រាប់សកម្មភាពមួយដែលផ្តល់ភាពរីករាយស្ងប់ ដោយមិនមានលទ្ធផលដែលត្រូវសម្រេច។ វាអាចជួយឱ្យសប្តាហ៍រវល់មានអារម្មណ៍មិនសូវចង្អៀត។"
       },
-      "luckyNumber": 38,
+      "luckyNumber": 93,
       "bestDay": "friday",
       "scores": {
-        "love": 88,
-        "career": 77,
-        "money": 80,
-        "health": 72,
-        "luck": 86
+        "love": 87,
+        "career": 80,
+        "money": 77,
+        "health": 76,
+        "luck": 90
       }
     }
   ]
